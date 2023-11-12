@@ -34,3 +34,27 @@ $response = $gameServerQuery->process();
 
 var_dump($response);
 ```
+
+
+3. Add custom filter:
+
+```php
+$gameQueryServer->filter(ColorStripFilter::class, [
+    'protocols' => [], // [] = all protocols, [CounterStrikeGlobalOffensiveProtocol::class, ConanExilesProtocol::class, ...] - applies only to these protocols and their children
+
+    // Filter sections.
+    // If 'sections' is an empty array, then the filter will be skipped.
+    'sections'  => [
+        // [] = all keys, ['hostname', 'map', ...] - applies only to these keys, null = don't filter this section
+        Result::GENERAL_CATEGORY => [Result::GENERAL_HOSTNAME_SUBCATEGORY],
+        Result::PLAYERS_CATEGORY => [Result::PLAYERS_NAME_SUBCATEGORY],
+        Result::RULES_CATEGORY   => null,
+    ],
+
+    // Set extra parameters (if necessary for custom or future filters).
+    'options'   => [],
+]);
+$response = $gameServerQuery->process();
+
+var_dump($response);
+```
