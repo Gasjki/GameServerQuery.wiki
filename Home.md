@@ -4,13 +4,13 @@ Starting from [GameQ - Austinb's library](https://github.com/Austinb/GameQ), I t
 
 Currently, the GameServerQuery flow looks like this:
 
-![GameServerQuery drawio(3)](https://github.com/Gasjki/GameServerQuery/assets/4936352/ffc3feca-1580-448f-9863-c773063276d3)
+![GameServerQuery drawio(4)](https://github.com/Gasjki/GameServerQuery/assets/4936352/587cd7f8-93eb-4a84-8911-aed08e5c7016)
 
 > Note: It seems linear, I know, but it isn't. You can set a different formater, before adding servers. However, this is the flow that I highly recommend to be used for a clearer view. As you can see, only one step is required, while the other steps can be completely skipped.
 
 Summary:
-1. [How to install?](https://github.com/Gasjki/GameServerQuery/wiki/I.-How-to-install-this-script%3F)
-2. [Examples](https://github.com/Gasjki/GameServerQuery/wiki/II.-Examples)
+[I. How to install this script?](https://github.com/Gasjki/GameServerQuery/wiki/I.-How-to-install-this-script%3F)
+[II. Examples](https://github.com/Gasjki/GameServerQuery/wiki/II.-Examples)
 3. Configure GameServerQuery (configure timeout, stream timeout, write wait and more)
 4. Filters: Available filters / How-To: Create your own filter
 5. Protocols: Available protocols & games / How-To: Create your own protocol & game
