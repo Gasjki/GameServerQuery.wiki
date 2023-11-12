@@ -4,7 +4,7 @@ Starting from [GameQ - Austinb's library](https://github.com/Austinb/GameQ), I t
 
 Currently, the GameServerQuery flow looks like this:
 
-![GameServerQuery drawio(5)](https://github.com/Gasjki/GameServerQuery/assets/4936352/4e5b7305-fd57-4fb5-9a54-4dcdaf7e3463)
+![GameServerQuery drawio(6)](https://github.com/Gasjki/GameServerQuery/assets/4936352/5ba20f66-9b94-4391-832b-351bfc5586fe)
 
 > Note: It seems linear, I know, but it isn't. You can set a different formater, before adding servers. However, this is the flow that I highly recommend to be used for a clearer view. As you can see, only one step is required, while the other steps can be completely skipped.
 
