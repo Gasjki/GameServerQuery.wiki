@@ -35,7 +35,6 @@ $response = $gameServerQuery->process();
 var_dump($response);
 ```
 
-
 3. Set filter and customize it:
 
 ```php
@@ -61,6 +60,19 @@ $gameQueryServer->filter(ColorStripFilter::class, [
     // Set extra parameters (if necessary for custom or future filters).
     'options'   => [],
 ]);
+$response = $gameServerQuery->process();
+
+var_dump($response);
+```
+
+4. Set formater to XML - Response will be formatted as XML, instead of array (default).
+
+```php
+use GameServerQuery\Formatter\Types\XMLFormatter;
+
+...
+
+$gameQueryServer->formatter(XMLFormatter::class);
 $response = $gameServerQuery->process();
 
 var_dump($response);
