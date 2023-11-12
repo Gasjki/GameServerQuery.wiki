@@ -39,6 +39,8 @@ var_dump($response);
 3. Add custom filter:
 
 ```php
+...
+
 $gameQueryServer->filter(ColorStripFilter::class, [
     'protocols' => [], // [] = all protocols, [CounterStrikeGlobalOffensiveProtocol::class, ConanExilesProtocol::class, ...] - applies only to these protocols and their children
 
