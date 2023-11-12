@@ -6,7 +6,7 @@ Currently, the GameServerQuery flow looks like this:
 
 ![GameServerQuery drawio(3)](https://github.com/Gasjki/GameServerQuery/assets/4936352/ffc3feca-1580-448f-9863-c773063276d3)
 
-> Note: It seems linear, I know, but it isn't. You can set a different formater, before adding servers. However, this is the flow that I highly recommend to be used for a clearer view.
+> Note: It seems linear, I know, but it isn't. You can set a different formater, before adding servers. However, this is the flow that I highly recommend to be used for a clearer view. As you can see, only one step is required, while the other steps can be completely skipped.
 
 Summary:
 1. [How to install?](https://github.com/Gasjki/GameServerQuery/wiki/I.-How-to-install-this-script%3F)
