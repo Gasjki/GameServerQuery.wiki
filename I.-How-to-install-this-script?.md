@@ -1,6 +1,6 @@
 In order to install this script in your project, you need to make sure that your project uses [Composer](https://getcomposer.org/) to manage your dependencies. 
 
-**If you don't have Composer installed, you WON'T be able to use this script without workarounds**.
+⚠️ **Note:** If you don't have Composer installed, you WON'T be able to use this script.
 
 Before installing this script, make sure that your environment meets the following requirements:
 - PHP 8.0+
