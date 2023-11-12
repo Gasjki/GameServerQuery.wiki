@@ -4,6 +4,8 @@ Starting from [GameQ - Austinb's library](https://github.com/Austinb/GameQ), I t
 
 Currently, the GameServerQuery flow looks like this:
 
+![GameServerQuery drawio(2)](https://github.com/Gasjki/GameServerQuery/assets/4936352/58aefe67-9bf3-449b-b740-a3bb6070c64d)
+
 > Note: It seems linear, I know, but it isn't. You can set a different formater, before adding servers. However, this is the flow that I highly recommend to be used for a clearer view.
 
 Summary:
