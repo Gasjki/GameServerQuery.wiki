@@ -3,7 +3,7 @@ If you are here, it means that you already followed all the steps described unde
 
 ### Examples
 
-1. Creating new GameServerQuery instance and using it with default configuration - Query one server:
+1. Query one server:
 
 ```php
 use GameServerQuery\GameServerQuery;
@@ -16,7 +16,7 @@ $response = $gameServerQuery->process();
 var_dump($response);
 ```
 
-2. Creating new GameServerQuery instance and using it with default configuration - Query multiple servers:
+2. Query multiple servers:
 
 ```php
 use GameServerQuery\GameServerQuery;
