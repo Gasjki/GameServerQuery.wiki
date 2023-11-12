@@ -9,9 +9,9 @@ Currently, the GameServerQuery flow looks like this:
 > Note: It seems linear, I know, but it isn't. You can set a different formater, before adding servers. However, this is the flow that I highly recommend to be used for a clearer view. As you can see, only one step is required, while the other steps can be completely skipped.
 
 Summary:
-[I. How to install this script?](https://github.com/Gasjki/GameServerQuery/wiki/I.-How-to-install-this-script%3F)
 
-[II. Examples](https://github.com/Gasjki/GameServerQuery/wiki/II.-Examples)
+[I. How to install this script?](https://github.com/Gasjki/GameServerQuery/wiki/I.-How-to-install-this-script%3F)<br />
+[II. Examples](https://github.com/Gasjki/GameServerQuery/wiki/II.-Examples)<br />
 
 3. Configure GameServerQuery (configure timeout, stream timeout, write wait and more)
 4. Filters: Available filters / How-To: Create your own filter
