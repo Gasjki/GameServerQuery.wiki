@@ -36,7 +36,7 @@ var_dump($response);
 ```
 
 
-3. Add custom filter:
+3. Set filter and customize it:
 
 ```php
 ...
