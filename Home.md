@@ -12,6 +12,6 @@ Summary:
 1. [How to install?](https://github.com/Gasjki/GameServerQuery/wiki/I.-How-to-install-this-script%3F)
 2. [Examples](https://github.com/Gasjki/GameServerQuery/wiki/II.-Examples)
 3. Configure GameServerQuery (configure timeout, stream timeout, write wait and more)
-4. Create your custom filter
-5. Create your custom protocol (and/or game)
-6. Create your custom formater
+4. Filters: Available filters / How-To: Create your own filter
+5. Protocols: Available protocols & games / How-To: Create your own protocol & game
+6. Formaters: Available formaters / How-To: Create your own formater
