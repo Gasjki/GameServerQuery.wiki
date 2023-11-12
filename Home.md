@@ -10,7 +10,9 @@ Currently, the GameServerQuery flow looks like this:
 
 Summary:
 [I. How to install this script?](https://github.com/Gasjki/GameServerQuery/wiki/I.-How-to-install-this-script%3F)
+
 [II. Examples](https://github.com/Gasjki/GameServerQuery/wiki/II.-Examples)
+
 3. Configure GameServerQuery (configure timeout, stream timeout, write wait and more)
 4. Filters: Available filters / How-To: Create your own filter
 5. Protocols: Available protocols & games / How-To: Create your own protocol & game
