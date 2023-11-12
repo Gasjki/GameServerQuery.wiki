@@ -42,7 +42,12 @@ var_dump($response);
 ...
 
 $gameQueryServer->filter(ColorStripFilter::class, [
-    'protocols' => [], // [] = all protocols, [CounterStrikeGlobalOffensiveProtocol::class, ConanExilesProtocol::class, ...] - applies only to these protocols and their children
+    // Note:
+    // If *protocols = []* -> Filter applies to all games
+    // If *protocols = [CounterStrikeGlobalOffensiveProtocol::class, ConanExilesProtocol::class, ...]* -> Filter applies only to those games
+    // If *protocols = [SourceProtocol::class]* -> Filter applies to all derived game protocols
+    // (e.g.: If value is *Source*, then CS, HL and all classes will apply this filter)
+    'protocols' => [],
 
     // Filter sections.
     // If 'sections' is an empty array, then the filter will be skipped.
