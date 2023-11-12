@@ -29,7 +29,7 @@ $servers = [
 ];
 
 $gameServerQuery = new GameServerQuery\GameServerQuery();
-$gameServerQuery->server(...$servers);
+$gameServerQuery->servers(...$servers);
 $response = $gameServerQuery->process();
 
 var_dump($response);
